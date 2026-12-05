@@ -11,12 +11,12 @@
 
       <a-sphere position="0 1.25 -1" radius="1.25" color="#EF2D5E" shadow="cast: true; receive: true"></a-sphere>
       <a-box position="-1 0.5 1" rotation="0 45 0" width="1" height="1" depth="1" src="../../test/look-at/marble.jpg" shadow="cast: true; receive: true"></a-box>
-      <a-cylinder position="1 0.75 1" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>
+      <a-cylinder shadow="cast: true; receive: true" position="1 0.75 1" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>
       <a-plane id="boden" rotation="-90 0 0" width="10" height="10"
          color="#7BC8A4" shadow="receive: true">
           </a-plane>
 
-      <a-cone position="3 0.75 -1" radius-bottom="0.5"
+      <a-cone shadow="cast: true; receive: true" position="3 0.75 -1" radius-bottom="0.5"
         height="1.5" color="#FF5733"></a-cone>
 
       <a-sky color="#ECECEC"></a-sky>
@@ -29,10 +29,11 @@
         </a-light>
 
       <a-obj-model
+        shadow="cast: true; receive: true"
         src="../../assets/models/crate/crate.obj"
         position="-2 0.5 -3"
         scale="0.5 0.5 0.5"
-        color="#A0522D">
+        mtl="../../assets/models/crate/crate.mtl">
         </a-obj-model>
 
 
